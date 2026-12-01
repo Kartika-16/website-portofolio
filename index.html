@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d17">
+  <meta name="description" content="Portofolio Amalia Kartika — Informatika, UI/UX Design, dan Front-End Development.">
+  <title>Amalia Kartika — Creative Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/portfolio-data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="ambient ambient-three" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span>✦</span></div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Amalia Kartika, kembali ke beranda">
+        <span class="brand-symbol"><i></i><i></i><i></i></span>
+        <span class="brand-word">AMALIA KARTIKA</span>
+      </a>
+      <div class="system-pill"><span class="status-pulse"></span><span>PORTFOLIO ONLINE</span></div>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Buka navigasi" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+        <a href="#about">About</a>
+        <a href="#projects">Works</a>
+        <a href="#experience">Journey</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-contact" href="#contact">Contact <span>↗</span></a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Aktifkan mode siang" title="Ganti mode tampilan">
+        <span class="theme-icon" id="theme-icon" aria-hidden="true">☼</span>
+        <span class="theme-label" id="theme-label">LIGHT MODE</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy" data-reveal>
+        <div class="eyebrow"><span class="eyebrow-spark">✦</span><span>HELLO, NICE TO MEET YOU</span><span class="eyebrow-line"></span><span class="eyebrow-code">AK / 2026</span></div>
+        <p class="hero-pretitle">Hai, aku <span class="wave" aria-hidden="true">✌️</span></p>
+        <h1>Amalia<br><span class="name-highlight">Kartika</span><span class="hero-period">.</span></h1>
+        <div class="role-line"><span class="role-indicator"></span><span id="typed-role">UI/UX Enthusiast</span><span class="typing-caret" aria-hidden="true"></span></div>
+        <p class="hero-description">Mahasiswa Informatika yang senang mengubah ide menjadi pengalaman digital yang <em>menarik, nyaman, dan interaktif.</em></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore My Works <span>↗</span></a>
+          <a class="button button-ghost" href="#about"><span class="button-spark">✧</span> Kenalan dulu</a>
+        </div>
+        <div class="hero-meta">
+          <div><span class="meta-dot cyan"></span><span>UI/UX DESIGN</span></div>
+          <i>/</i>
+          <div><span class="meta-dot violet"></span><span>FRONT-END DEVELOPMENT</span></div>
+          <i>/</i>
+          <div><span class="meta-dot pink"></span><span>CREATIVE THINKING</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual hero-portrait-visual" data-reveal data-delay="160" aria-label="Foto Amalia Kartika">
+        <div class="visual-orbit orbit-a"></div>
+        <div class="visual-orbit orbit-b"></div>
+        <div class="visual-orbit orbit-c"></div>
+        <div class="portrait-glow" aria-hidden="true"></div>
+        <span class="float-icon float-star">✦</span>
+        <span class="float-icon float-heart">♡</span>
+        <span class="float-icon float-spark">✧</span>
+        <span class="float-icon float-plus">＋</span>
+        <div class="hero-portrait-wrap">
+          <img class="hero-portrait" src="assets/images/amalia-kartika.webp" alt="Foto Amalia Kartika mengenakan hijab hitam" fetchpriority="high">
+        </div>
+        <div class="float-note note-top"><span class="note-emoji">✦</span><span>dream it<br><b>design it</b></span></div>
+        <div class="float-note note-bottom"><span class="note-live"></span><span>currently growing</span><span class="note-spark">✦</span></div>
+        <div class="visual-shadow"></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-cue-line"></span><span>SCROLL TO EXPLORE</span><span>↓</span></a>
+      <span class="hero-watermark" aria-hidden="true">PORTFOLIO</span>
+    </section>
+
+    <section class="ticker" aria-label="Bidang yang diminati"><div class="ticker-track">
+      <span>UI/UX DESIGN</span><b>✦</b><span>FRONT-END DEVELOPMENT</span><b>✧</b><span>CREATIVE THINKING</span><b>✦</b><span>USER EXPERIENCE</span><b>✧</b><span>UI/UX DESIGN</span><b>✦</b><span>FRONT-END DEVELOPMENT</span><b>✧</b><span>CREATIVE THINKING</span><b>✦</b><span>USER EXPERIENCE</span><b>✧</b>
+    </div></section>
+
+    <section class="section section-shell about-section" id="about">
+      <div class="section-kicker" data-reveal><span>01 / ABOUT ME</span><i></i><b>✿</b></div>
+      <div class="about-layout">
+        <div class="about-heading" data-reveal><p class="mini-label">A LITTLE INTRODUCTION</p><h2>Curious mind.<br>Creative <span class="gradient-text">心</span><br><span class="serif-accent">digital soul.</span></h2><div class="hand-drawn-arrow">↘</div></div>
+        <div class="about-copy" data-reveal data-delay="120">
+          <p class="about-lead">Aku percaya, pengalaman digital yang baik bukan hanya terlihat keren, tetapi juga terasa mudah dan menyenangkan saat digunakan.</p>
+          <p id="about-description">Saya Amalia Kartika, mahasiswa Program Studi Informatika di UIN Sultan Maulana Hasanuddin Banten. Saya tertarik pada bidang UI/UX Design dan Front-End Development, terutama proses merancang antarmuka lalu menerjemahkannya menjadi website yang responsif.</p>
+          <p>Saya senang mengeksplorasi ide, mempelajari hal baru, dan menggabungkan kreativitas dengan teknologi untuk membangun pengalaman digital yang lebih baik.</p>
+          <div class="about-facts">
+            <div class="fact-card"><span class="fact-icon">⌘</span><span class="fact-label">EDUCATION</span><strong>Informatika</strong><small>UIN SMH Banten · 2023—sekarang</small></div>
+            <div class="fact-card"><span class="fact-icon">✧</span><span class="fact-label">FOCUS AREA</span><strong>UI/UX + Front-End</strong><small>Design it, then build it</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="about-stamp" data-reveal><span>✦</span><p>stay curious<br>keep creating</p><b>☺</b></div>
+    </section>
+
+    <section class="section section-shell projects-section" id="projects">
+      <div class="section-kicker" data-reveal><span>02 / SELECTED WORKS</span><i></i><b>✳</b></div>
+      <div class="section-heading-row" data-reveal><div><p class="mini-label">A COLLECTION OF MY WORK</p><h2>Selected <span class="serif-accent">projects.</span></h2></div><p class="section-side-note">Ide yang dirancang,<br>lalu diwujudkan jadi pengalaman.</p></div>
+      <div class="filter-row" role="group" aria-label="Filter proyek" data-reveal>
+        <button class="filter-button is-active" data-filter="all" aria-pressed="true">All works <span>✦</span></button>
+        <button class="filter-button" data-filter="uiux" aria-pressed="false">UI/UX Design</button>
+        <button class="filter-button" data-filter="frontend" aria-pressed="false">Front-End</button>
+      </div>
+      <div class="project-grid" id="project-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section section-shell journey-section" id="experience">
+      <div class="section-kicker" data-reveal><span>03 / EXPERIENCE & ORGANIZATION</span><i></i><b>✿</b></div>
+      <div class="section-heading-row" data-reveal><div><p class="mini-label">LEARN · COLLABORATE · GROW</p><h2>My <span class="serif-accent">journey.</span></h2></div><p class="section-side-note">Setiap pengalaman punya cerita<br>dan pelajaran tersendiri.</p></div>
+      <div class="journey-grid">
+        <div class="journey-column"><div class="column-heading" data-reveal><span class="column-symbol">✦</span><div><small>PROFESSIONAL EXPERIENCE</small><h3>Experience</h3></div></div><div class="timeline" id="experience-list"></div></div>
+        <div class="journey-column"><div class="column-heading org-heading" data-reveal><span class="column-symbol">♡</span><div><small>TEAM & COMMUNITY</small><h3>Organization</h3></div></div><div class="timeline org-timeline" id="organization-list"></div></div>
+      </div>
+    </section>
+
+    <section class="section section-shell certificates-section" id="certificates">
+      <div class="section-kicker" data-reveal><span>04 / CERTIFICATES</span><i></i><b>✧</b></div>
+      <div class="section-heading-row" data-reveal><div><p class="mini-label">LITTLE MILESTONES, BIG GROWTH</p><h2>Proof of <span class="serif-accent">progress.</span></h2></div><p class="section-side-note">Ruang untuk perjalanan belajar<br>dan pencapaian yang sudah diraih.</p></div>
+      <div class="certificate-note" data-reveal><span class="note-heart">♡</span><div><strong>Every milestone, documented.</strong><p>9 sertifikat sudah ditambahkan — mulai dari kelas Dicoding, pelatihan BRIN, hingga penyelesaian program magang. Klik kartu untuk membuka PDF aslinya.</p></div><span class="certificate-total"><b>09</b><small>DOCUMENTS</small></span><span class="note-star">✦</span></div>
+      <div class="certificate-grid" id="certificate-grid"></div>
+    </section>
+
+    <section class="section section-shell skills-section" id="skills">
+      <div class="section-kicker" data-reveal><span>05 / SKILLS & TOOLS</span><i></i><b>⌘</b></div>
+      <div class="skills-layout">
+        <div class="skills-intro" data-reveal><p class="mini-label">MY CREATIVE TOOLBOX</p><h2>Skills that<br>make ideas <span class="serif-accent">happen.</span></h2><p>Beberapa kemampuan dan tools yang saya gunakan serta terus kembangkan.</p><div class="skills-doodle">✳ <span>✧</span> ♡</div></div>
+        <div class="skill-groups" id="skill-groups" data-reveal data-delay="120"></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-glow"></div>
+      <div class="section-shell contact-inner" data-reveal>
+        <div class="section-kicker contact-kicker"><span>06 / SAY HELLO</span><i></i><b>✦</b></div>
+        <p class="mini-label">HAVE A PROJECT OR JUST WANT TO CONNECT?</p>
+        <h2>Let's create<br>something <span class="serif-accent">meaningful.</span></h2>
+        <p class="contact-description">Terbuka untuk belajar, berbagi ide, berkolaborasi, dan bertemu dengan orang-orang baru.</p>
+        <div class="contact-actions" id="contact-action"><span class="contact-setup-note">✦ Tambahkan email aktifmu di <code>assets/js/portfolio-data.js</code> untuk mengaktifkan tombol email.</span></div>
+        <div class="social-links" id="social-links"></div>
+        <div class="contact-decoration contact-decoration-one">✧</div><div class="contact-decoration contact-decoration-two">♡</div><div class="contact-decoration contact-decoration-three">✦</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="footer-brand" href="#home">AMALIA KARTIKA</a>
+    <span>Designed with curiosity & a little sparkle <b>✦</b></span>
+    <span>© <span id="current-year">2026</span> Amalia Kartika</span>
+  </footer>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Kembali ke atas">↑</button>
+</body>
+</html>
